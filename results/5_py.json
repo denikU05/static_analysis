@@ -1,0 +1,17 @@
+{
+  "file": "5.py",
+  "metrics": {
+    "total_var_name_length": 148,
+    "source_char_count": 282,
+    "sloc": 19,
+    "unique_identifiers": 21,
+    "comment_ratio": 0.11137440758293839,
+    "keyword_goto_count": 0,
+    "max_line_length": 42,
+    "avg_identifier_length": 4.352941176470588,
+    "nesting_depth": 2,
+    "cyclomatic_complexity": 6,
+    "branch_count": 4,
+    "loop_count": 1
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "file": "3.cpp",
+  "metrics": {
+    "total_var_name_length": 247,
+    "source_char_count": 1648,
+    "sloc": 49,
+    "unique_identifiers": 31,
+    "comment_ratio": 0.046209761163032194,
+    "keyword_goto_count": 0,
+    "max_line_length": 106,
+    "avg_identifier_length": 2.4455445544554455,
+    "nesting_depth": 3,
+    "cyclomatic_complexity": 9,
+    "branch_count": 7,
+    "loop_count": 1
+  }
+}
